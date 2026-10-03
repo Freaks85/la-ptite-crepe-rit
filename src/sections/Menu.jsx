@@ -51,12 +51,21 @@ const Menu = () => {
         {
           name: 'Galettes Spéciales',
           items: [
-            { name: 'Boulotte', desc: 'Jambon, chèvre, miel, salade & noix', price: '13,00€' },
-            { name: 'Bel Air', desc: 'Crème fraîche, reblochon de Savoie AOP, lardons, pommes de terre & oignons caramélisés', price: '14,50€' },
+            { name: 'Boulotte', desc: 'Jambon, chèvre, miel, salade & noix', price: '13,50€' },
+            { name: 'Bel Air', desc: 'Crème fraîche, reblochon de Savoie AOP, lardons, pommes de terre & oignons caramélisés', price: '15,00€' },
             { name: 'Marine', desc: 'Saumon fumé, crème ciboulette & salade', price: '15,50€' },
-            { name: 'Guynemer', desc: 'Andouille de Guémené, pommes de terre, oignons caramélisés & crème de moutarde', price: '14,80€' },
+            { name: 'Guynemer', desc: 'Andouille de Guémené, pommes de terre, oignons caramélisés & crème de moutarde', price: '15,00€' },
             { name: 'Nantes', desc: 'Emmental, Curé nantais, pommes de terre, poulet tandoori & salade', price: '15,60€' },
-            { name: 'Mimosas', desc: 'Melon snacké, burratina, jambon Serrano affiné, crumble menthe-citron, crème de balsamique', price: '17,00€' },
+            { name: 'Lucioles', desc: 'Œuf, pulled pork (effiloché de porc), Tomme de Vache « Le Bec Fin » Bio, sauce ranch, oignons frits, salade', price: '16,50€' },
+            { name: 'Bruyères', desc: 'Œuf, brunoise de patate douce violette, chèvre, sauce crémeuse patate douce violette/Serrano, croustillant de Serrano', price: '14,50€' },
+          ],
+        },
+        {
+          name: 'Suppléments',
+          items: [
+            { name: 'Supplément salade', price: '1,80€' },
+            { name: 'Œufs, champignons, emmental, oignons (...)', price: '2,00€' },
+            { name: 'Andouille de Guémené, saumon fumé, Curé nantais, chèvre (...)', price: '3,50€' },
           ],
         },
         {
@@ -70,9 +79,8 @@ const Menu = () => {
         {
           name: 'Les Salades',
           items: [
-            { name: 'Poissons', desc: 'Salade verte, tomates fraîches, saumon fumé, chèvre, graines de courge, crème ciboulette, oignons pickles', price: '16,50€' },
-            { name: 'Mésanges', desc: 'Salade verte, tomates fraîches, oignons pickles, camembert rôti au miel ou chèvre chaud, jambon Serrano affiné, noix', price: '16,50€' },
-            { name: 'Perruche', desc: 'Salade verte, tomates fraîches, oignons pickles, burratina, melon, pignons de pins torréfiés, crème de balsamique', price: '16,50€' },
+            { name: 'Poissons', desc: 'Salade verte, tomates confites, saumon fumé, chèvre, graines de courge, crème ciboulette, oignons pickles', price: '16,50€' },
+            { name: 'Mésanges', desc: 'Salade verte, tomates confites, oignons pickles, camembert rôti au miel ou chèvre chaud, jambon Serrano affiné, noix', price: '16,50€' },
           ],
         },
       ],
@@ -109,8 +117,7 @@ const Menu = () => {
             { name: 'Lucas', desc: 'Chocolat, confiture d\'oranges amères, flambée au Cointreau', price: '8,20€' },
             { name: 'Babou', desc: 'Brownie noix de pécan, caramel, noix de coco râpée, glace coco', price: '8,50€' },
             { name: 'Ambre', desc: 'Beurre de cacahuète, M&M\'S, chantilly', price: '8,50€' },
-            { name: 'Pierre-Antoine', desc: 'Tartare de fraises fraîches, Coulis de fruits rouges, Menthe fraîche ciselée, Sorbet Citron-Basilic', price: '11,00€' },
-            { name: 'Emma', desc: 'Crème fruit de la passion/vanille, Brisure de palet breton, Glace framboise', price: '8,50€' },
+            { name: 'Liam', desc: 'Crémeux pop-corn, caramel, pop-corn caramélisé et fleur de sel, glace vanille', price: '8,50€' },
           ],
         },
         {
@@ -191,7 +198,7 @@ const Menu = () => {
             { name: 'Grimbergen rouge', price: '6,50€', unit: '33cl' },
             { name: 'Liefmans Fruitesse', desc: 'Bière aromatisée aux fruits rouges', price: '6,50€', unit: '25cl' },
             { name: 'Brigantine', desc: 'Bière artisanale de Pornic - Ambrée ou blanche', price: '6,50€', unit: '33cl' },
-            { name: 'La Dilettante', desc: 'Bière bio vannetaise — Blonde pale ale, Blanche IPA, Blonde orangée IPA', price: '7,50€', unit: '33cl' },
+            { name: 'La Dilettante', desc: 'Bière vannetaise — Blonde pale ale, Blanche IPA, Blonde orangée IPA', price: '7,50€', unit: '33cl' },
           ],
         },
         {
