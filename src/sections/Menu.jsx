@@ -57,7 +57,7 @@ const Menu = () => {
             { name: 'Guynemer', desc: 'Andouille de Guémené, pommes de terre, oignons caramélisés & crème de moutarde', price: '15,00€' },
             { name: 'Nantes', desc: 'Emmental, Curé nantais, pommes de terre, poulet tandoori & salade', price: '15,60€' },
             { name: 'Lucioles', desc: 'Œuf, pulled pork (effiloché de porc), Tomme de Vache « Le Bec Fin » Bio, sauce ranch, oignons frits, salade', price: '16,50€' },
-            { name: 'Bruyères', desc: 'Œuf, brunoise de patate douce violette, chèvre, sauce crémeuse patate douce violette/Serrano, croustillant de Serrano', price: '14,50€' },
+            { name: 'Sables', desc: 'Saint-Jacques de la baie de Saint-Brieuc snackées, purée de potimarron légèrement vanillée, sauce hollandaise et éclats de noix de cajou torréfiées, zeste de citron vert', price: '18,00€' },
           ],
         },
         {
@@ -117,7 +117,7 @@ const Menu = () => {
             { name: 'Lucas', desc: 'Chocolat, confiture d\'oranges amères, flambée au Cointreau', price: '8,20€' },
             { name: 'Babou', desc: 'Brownie noix de pécan, caramel, noix de coco râpée, glace coco', price: '8,50€' },
             { name: 'Ambre', desc: 'Beurre de cacahuète, M&M\'S, chantilly', price: '8,50€' },
-            { name: 'Liam', desc: 'Crémeux pop-corn, caramel, pop-corn caramélisé et fleur de sel, glace vanille', price: '8,50€' },
+            { name: 'Paolo', desc: 'Éclats de riz soufflé chocolatés, chocolat, boule vanille', price: '7,20€' },
           ],
         },
         {
