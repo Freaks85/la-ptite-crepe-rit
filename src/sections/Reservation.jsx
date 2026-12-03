@@ -122,7 +122,7 @@ const Reservation = () => {
               </Button>
             </div>
 
-            <p className="mt-4 text-sm text-wood/60">
+            <p className="mt-4 text-sm text-wood-dark/80">
               * Une confirmation vous sera envoyée par email
             </p>
           </form>
@@ -190,9 +190,11 @@ const Reservation = () => {
             {/* Image du restaurant */}
             <div className="mt-8 rounded-xl overflow-hidden h-40">
               <img
-                src="/salle-complete.jpg"
+                src="/salle-complete-sm.webp"
                 alt="L'intérieur du restaurant"
                 className="w-full h-full object-cover"
+                loading="lazy"
+                decoding="async"
               />
             </div>
           </div>

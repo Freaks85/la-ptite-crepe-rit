@@ -132,28 +132,30 @@ const GiftCard = () => {
               <div className="w-12 h-12 mx-auto mb-2 bg-sage/10 rounded-full flex items-center justify-center">
                 <Gift className="w-5 h-5 text-sage" />
               </div>
-              <p className="text-sm text-wood/70">Envoi immédiat par email</p>
+              <p className="text-sm text-wood-dark/80">Envoi immédiat par email</p>
             </div>
             <div className={`transition-all duration-500 delay-[400ms] ${isLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-90'}`}>
               <div className="w-12 h-12 mx-auto mb-2 bg-sage/10 rounded-full flex items-center justify-center">
                 <Heart className="w-5 h-5 text-sage" />
               </div>
-              <p className="text-sm text-wood/70">Message personnalisé</p>
+              <p className="text-sm text-wood-dark/80">Message personnalisé</p>
             </div>
             <div className={`transition-all duration-500 delay-500 ${isLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-90'}`}>
               <div className="w-12 h-12 mx-auto mb-2 bg-sage/10 rounded-full flex items-center justify-center">
                 <Sparkles className="w-5 h-5 text-sage" />
               </div>
-              <p className="text-sm text-wood/70">Valable 1 an</p>
+              <p className="text-sm text-wood-dark/80">Valable 1 an</p>
             </div>
           </div>
 
           {/* Image décorative */}
           <div className="mt-8 rounded-2xl overflow-hidden shadow-lg hidden lg:block">
             <img
-              src="/enseigne-neon.jpg"
+              src="/enseigne-neon-sm.webp"
               alt="Enseigne La P'tite Crêpe Rit"
               className="w-full h-48 object-cover"
+              loading="lazy"
+              decoding="async"
             />
           </div>
         </div>
@@ -167,7 +169,7 @@ const GiftCard = () => {
 
           <form onSubmit={handleSubmit} className="space-y-5">
             <div className="p-4 bg-cream-warm rounded-lg">
-              <p className="text-sm text-wood/70 mb-1">Montant sélectionné</p>
+              <p className="text-sm text-wood-dark/80 mb-1">Montant sélectionné</p>
               <p className="font-display text-2xl text-sage-dark">
                 {selectedAmount ? `${selectedAmount}€` : 'Choisissez un montant'}
               </p>
@@ -212,7 +214,7 @@ const GiftCard = () => {
               </Button>
             </div>
 
-            <p className="text-xs text-wood/50 text-center">
+            <p className="text-xs text-wood-dark/75 text-center">
               Le chèque cadeau sera envoyé par email au destinataire.
               Paiement sécurisé.
             </p>

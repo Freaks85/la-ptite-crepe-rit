@@ -25,7 +25,7 @@ const Input = ({
           w-full px-4 py-3 rounded-lg
           bg-white border-2 border-cream-warm
           focus:border-sage focus:outline-none
-          text-wood-dark placeholder:text-wood/40
+          text-wood-dark placeholder:text-wood-dark/75
           transition-colors duration-300
         "
         {...props}

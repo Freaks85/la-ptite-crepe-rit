@@ -21,12 +21,16 @@ const Footer = () => {
             {/* Logo with background */}
             <div className="w-24 h-24 bg-cream-light rounded-full p-2 mb-4">
               <img
-                src="/logo.png"
+                src="/logo-sm.webp"
                 alt="La P'tite Crêpe Rit - Pornic"
                 className="w-full h-full object-contain"
+                width="96"
+                height="96"
+                loading="lazy"
+                decoding="async"
               />
             </div>
-            <p className="text-wood/70 mb-6 leading-relaxed">
+            <p className="text-wood-dark/80 mb-6 leading-relaxed">
               Crêperie artisanale à Pornic depuis 2015.
               Galettes au sarrasin et crêpes gourmandes faites maison.
             </p>
@@ -46,13 +50,13 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-display text-lg mb-4">Navigation</h4>
+            <h2 className="font-display text-lg mb-4">Navigation</h2>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.name}>
                   <Link
                     to={link.to}
-                    className="text-wood/70 hover:text-wood-dark transition-colors duration-300"
+                    className="text-wood-dark/80 hover:text-wood-dark transition-colors duration-300"
                   >
                     {link.name}
                   </Link>
@@ -63,11 +67,11 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div>
-            <h4 className="font-display text-lg mb-4">Contact</h4>
+            <h2 className="font-display text-lg mb-4">Contact</h2>
             <ul className="space-y-4">
               <li className="flex gap-3">
                 <MapPin className="w-5 h-5 flex-shrink-0 text-sage-light" />
-                <span className="text-wood/70">
+                <span className="text-wood-dark/80">
                   {restaurantInfo.address.street}<br />
                   {restaurantInfo.address.postalCode} {restaurantInfo.address.city}
                 </span>
@@ -76,7 +80,7 @@ const Footer = () => {
                 <Phone className="w-5 h-5 flex-shrink-0 text-sage-light" />
                 <a
                   href={`tel:${restaurantInfo.phone.link}`}
-                  className="text-wood/70 hover:text-wood-dark transition-colors"
+                  className="text-wood-dark/80 hover:text-wood-dark transition-colors"
                 >
                   {restaurantInfo.phone.display}
                 </a>
@@ -85,7 +89,7 @@ const Footer = () => {
                 <Mail className="w-5 h-5 flex-shrink-0 text-sage-light" />
                 <a
                   href={`mailto:${restaurantInfo.email}`}
-                  className="text-wood/70 hover:text-wood-dark transition-colors"
+                  className="text-wood-dark/80 hover:text-wood-dark transition-colors"
                 >
                   {restaurantInfo.email}
                 </a>
@@ -96,7 +100,7 @@ const Footer = () => {
                   href={restaurantInfo.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-wood/70 hover:text-wood-dark transition-colors"
+                  className="text-wood-dark/80 hover:text-wood-dark transition-colors"
                 >
                   @laptitecreperit
                 </a>
@@ -106,12 +110,12 @@ const Footer = () => {
 
           {/* Hours */}
           <div>
-            <h4 className="font-display text-lg mb-4">Horaires</h4>
+            <h2 className="font-display text-lg mb-4">Horaires</h2>
             <div className="flex gap-3">
               <Clock className="w-5 h-5 flex-shrink-0 text-sage-light mt-1" />
-              <ul className="space-y-1 text-wood/70 text-sm">
+              <ul className="space-y-1 text-wood-dark/80 text-sm">
                 {restaurantInfo.hours.map((item) => (
-                  <li key={item.day} className={!item.open ? 'text-wood/50' : ''}>
+                  <li key={item.day} className={!item.open ? 'text-wood-dark/75' : ''}>
                     <span className="text-wood-dark font-medium">{item.day}:</span>{' '}
                     {item.hours}
                   </li>
@@ -125,7 +129,7 @@ const Footer = () => {
       {/* Bottom Bar */}
       <div className="bg-cream-warm border-t border-wood/10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-6">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-wood/60">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-wood-dark/80">
             <p>
               © {currentYear} La P'tite Crêpe Rit - Pornic. Tous droits réservés.
             </p>

@@ -1,14 +1,21 @@
+import { useSeo } from '../hooks/useSeo';
 import { Gift, MapPin, Clock, Instagram } from 'lucide-react';
 import { restaurantInfo } from '../config/restaurant';
 
 const ContactPage = () => {
+  useSeo({
+    title: "Contact, Horaires & Chèque Cadeau – La P'tite Crêpe Rit Pornic",
+    description: "Horaires, adresse (40 Rue des Sables, 44210 Pornic) et chèques cadeaux de La P'tite Crêpe Rit. Réservation au 02 40 64 49 36.",
+    path: '/contact',
+  });
+
   return (
     <div className="min-h-screen relative">
       {/* Background image */}
       <div
         className="fixed inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('/salle-verte.jpg')`,
+          backgroundImage: `url('/salle-verte.webp')`,
         }}
       />
       {/* Overlay */}
@@ -44,7 +51,7 @@ const ContactPage = () => {
                 Faites plaisir à ceux que vous aimez
               </h2>
 
-              <p className="text-wood/70 leading-relaxed max-w-xl mx-auto">
+              <p className="text-wood-dark/80 leading-relaxed max-w-xl mx-auto">
                 Offrez un moment de gourmandise et de convivialité ! Nos chèques cadeaux
                 sont disponibles directement au restaurant. Passez nous voir et
                 repartez avec un joli bon personnalisé, prêt à offrir.
@@ -53,13 +60,13 @@ const ContactPage = () => {
 
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div className="bg-sage/10 rounded-2xl p-6 text-center">
-                <p className="text-sm text-wood/60 mb-2">Montant</p>
+                <p className="text-sm text-wood-dark/80 mb-2">Montant</p>
                 <p className="font-display text-2xl text-sage-dark">
                   À votre convenance
                 </p>
               </div>
               <div className="bg-wood/10 rounded-2xl p-6 text-center">
-                <p className="text-sm text-wood/60 mb-2">Validité</p>
+                <p className="text-sm text-wood-dark/80 mb-2">Validité</p>
                 <p className="font-display text-2xl text-wood-dark">
                   1 an
                 </p>
@@ -67,7 +74,7 @@ const ContactPage = () => {
             </div>
 
             <div className="text-center">
-              <p className="text-wood/60 text-sm">
+              <p className="text-wood-dark/80 text-sm">
                 Disponible uniquement sur place, au restaurant
               </p>
             </div>
@@ -86,7 +93,7 @@ const ContactPage = () => {
                   <MapPin className="w-7 h-7 text-sage" />
                 </div>
                 <h4 className="font-display text-lg text-wood-dark mb-2">Adresse</h4>
-                <p className="text-wood/70 leading-relaxed">
+                <p className="text-wood-dark/80 leading-relaxed">
                   {restaurantInfo.address.street}<br />
                   {restaurantInfo.address.postalCode} {restaurantInfo.address.city}
                 </p>
@@ -98,9 +105,9 @@ const ContactPage = () => {
                   <Clock className="w-7 h-7 text-sage" />
                 </div>
                 <h4 className="font-display text-lg text-wood-dark mb-2">Horaires</h4>
-                <div className="text-wood/70 text-sm space-y-1">
+                <div className="text-wood-dark/80 text-sm space-y-1">
                   {restaurantInfo.hours.map((item) => (
-                    <p key={item.day} className={!item.open ? 'text-wood/40' : ''}>
+                    <p key={item.day} className={!item.open ? 'text-wood-dark/75' : ''}>
                       <span className="font-medium">{item.day}:</span> {item.hours}
                     </p>
                   ))}
@@ -117,11 +124,11 @@ const ContactPage = () => {
                   href={restaurantInfo.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sage hover:text-sage-dark transition-colors font-medium"
+                  className="text-sage-dark hover:text-wood-dark transition-colors font-medium"
                 >
                   @laptitecreperit
                 </a>
-                <p className="text-wood/50 text-sm mt-2">
+                <p className="text-wood-dark/75 text-sm mt-2">
                   Photos, actualités et gourmandises
                 </p>
               </div>

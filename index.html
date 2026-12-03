@@ -3,13 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/webp" href="/favicon.webp" />
-    <link rel="apple-touch-icon" href="/favicon.webp" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Preload critical resources -->
-    <link rel="preload" href="/logo.png" as="image" />
+    <link rel="preload" href="/hero-bg.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="preload" href="/logo.webp" as="image" type="image/webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Google Fonts chargées sans bloquer l'affichage -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap" /></noscript>
 
     <!-- SEO Primary Meta Tags -->
     <title>La P'tite Crêpe Rit | Crêperie Bretonne à Pornic (44)</title>
@@ -19,29 +24,30 @@
     <meta name="author" content="La P'tite Crêpe Rit" />
     <meta name="theme-color" content="#6B7F5E" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://laptitecreperit.fr" />
+    <link rel="canonical" href="https://www.laptitecreperit.fr/" />
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="restaurant" />
-    <meta property="og:url" content="https://laptitecreperit.fr" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.laptitecreperit.fr/" />
     <meta property="og:title" content="La P'tite Crêpe Rit | Crêperie Bretonne à Pornic" />
     <meta property="og:description" content="Crêperie artisanale à Pornic. Galettes au sarrasin, crêpes au froment faites maison avec des produits locaux. Terrasse et jardin." />
-    <meta property="og:image" content="/hero-bg.jpg" />
+    <meta property="og:image" content="https://www.laptitecreperit.fr/og-image.jpg" />
+    <meta property="og:image:alt" content="La P'tite Crêpe Rit, crêperie à Pornic" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:site_name" content="La P'tite Crêpe Rit" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://laptitecreperit.fr" />
-    <meta property="twitter:title" content="La P'tite Crêpe Rit | Crêperie Bretonne à Pornic" />
-    <meta property="twitter:description" content="Crêperie artisanale à Pornic. Galettes au sarrasin, crêpes au froment faites maison avec des produits locaux." />
-    <meta property="twitter:image" content="/hero-bg.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.laptitecreperit.fr/" />
+    <meta name="twitter:title" content="La P'tite Crêpe Rit | Crêperie Bretonne à Pornic" />
+    <meta name="twitter:description" content="Crêperie artisanale à Pornic. Galettes au sarrasin, crêpes au froment faites maison avec des produits locaux." />
+    <meta name="twitter:image" content="https://www.laptitecreperit.fr/og-image.jpg" />
 
     <!-- Geo Tags -->
     <meta name="geo.region" content="FR-44" />
     <meta name="geo.placename" content="Pornic" />
-    <meta name="geo.position" content="47.1167;-2.1000" />
-    <meta name="ICBM" content="47.1167, -2.1000" />
+    <meta name="geo.position" content="47.114842;-2.104012" />
+    <meta name="ICBM" content="47.114842, -2.104012" />
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -49,8 +55,9 @@
       "@context": "https://schema.org",
       "@type": "Restaurant",
       "name": "La P'tite Crêpe Rit",
-      "image": "/hero-bg.jpg",
-      "url": "https://laptitecreperit.fr",
+      "image": "https://www.laptitecreperit.fr/og-image.jpg",
+      "logo": "https://www.laptitecreperit.fr/logo.png",
+      "url": "https://www.laptitecreperit.fr/",
       "telephone": "+33240644936",
       "email": "lapetitcreperit44210@gmail.com",
       "address": {
@@ -63,8 +70,8 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 47.1167,
-        "longitude": -2.1000
+        "latitude": 47.114842,
+        "longitude": -2.104012
       },
       "servesCuisine": ["Crêperie", "Bretonne", "Française"],
       "priceRange": "€€",
@@ -91,7 +98,7 @@
       "sameAs": [
         "https://www.instagram.com/laptitecreperit/"
       ],
-      "hasMenu": "https://laptitecreperit.fr/carte",
+      "hasMenu": "https://www.laptitecreperit.fr/carte",
       "acceptsReservations": "True"
     }
     </script>

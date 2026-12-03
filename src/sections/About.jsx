@@ -99,7 +99,9 @@ const About = () => {
             {/* Main image */}
             <div className="aspect-[4/3] rounded-2xl shadow-2xl overflow-hidden">
               <img
-                src="/salle-pierre.jpg"
+                src="/salle-pierre.webp"
+                srcSet="/salle-pierre-sm.webp 640w, /salle-pierre.webp 1200w"
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 alt="Salle aux pierres apparentes de La P'tite Crêpe Rit"
                 className="w-full h-full object-cover"
                 loading="lazy"
@@ -110,7 +112,7 @@ const About = () => {
             {/* Secondary image overlay */}
             <div className="absolute -bottom-8 -right-8 w-40 h-40 md:w-48 md:h-48 rounded-xl shadow-xl overflow-hidden border-4 border-cream hidden sm:block">
               <img
-                src="/salle-verte.jpg"
+                src="/salle-verte-sm.webp"
                 alt="Salle végétale de La P'tite Crêpe Rit"
                 className="w-full h-full object-cover"
                 loading="lazy"
@@ -129,7 +131,7 @@ const About = () => {
                 </div>
                 <div>
                   <p className="font-display text-wood-dark">100%</p>
-                  <p className="text-sm text-wood/60">Fait maison</p>
+                  <p className="text-sm text-wood-dark/80">Fait maison</p>
                 </div>
               </div>
             </div>
@@ -150,7 +152,7 @@ const About = () => {
             <h4 className="font-display text-xl text-wood-dark mb-3">
               {feature.title}
             </h4>
-            <p className="text-wood/70 leading-relaxed">
+            <p className="text-wood-dark/80 leading-relaxed">
               {feature.description}
             </p>
           </div>

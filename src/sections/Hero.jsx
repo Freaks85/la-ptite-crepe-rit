@@ -41,7 +41,7 @@ const Hero = () => {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform"
         style={{
-          backgroundImage: `url('/hero-bg.jpg')`,
+          backgroundImage: `url('/hero-bg.webp')`,
         }}
       />
 
@@ -54,14 +54,18 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <h1 className="sr-only">La P'tite Crêpe Rit, crêperie bretonne à Pornic</h1>
         {/* Logo Image */}
         <div className="mb-8 logo-enter">
           <div className="w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 lg:w-72 lg:h-72 mx-auto bg-cream-light/95 rounded-full p-4 shadow-2xl">
             <img
-              src="/logo.png"
+              src="/logo.webp"
               alt="La P'tite Crêpe Rit - Pornic"
               className="w-full h-full object-contain"
               loading="eager"
+              fetchPriority="high"
+              width="288"
+              height="288"
             />
           </div>
         </div>

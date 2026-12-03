@@ -7,14 +7,14 @@ const Gallery = () => {
   const [galleryRef, galleryVisible] = useStaggeredReveal(8, 100);
 
   const photos = [
-    { src: '/salle-pierre-2.jpg', alt: 'Salle aux pierres apparentes', size: 'large' },
-    { src: '/salle-longue.jpg', alt: 'Salle avec banquette verte', size: 'medium' },
-    { src: '/crepe-sucree.jpg', alt: 'Crêpe sucrée au caramel', size: 'medium' },
-    { src: '/bar.jpg', alt: 'Notre bar', size: 'medium' },
-    { src: '/galette.jpg', alt: 'Galette au sarrasin', size: 'medium' },
-    { src: '/enseigne-neon.jpg', alt: 'Enseigne La P\'tite Crêpe Rit', size: 'large' },
-    { src: '/salle-complete.jpg', alt: 'Vue d\'ensemble du restaurant', size: 'medium' },
-    { src: '/table-intime.jpg', alt: 'Table intimiste', size: 'medium' },
+    { src: '/salle-pierre-2.webp', alt: 'Salle aux pierres apparentes', size: 'large' },
+    { src: '/salle-longue.webp', alt: 'Salle avec banquette verte', size: 'medium' },
+    { src: '/crepe-sucree.webp', alt: 'Crêpe sucrée au caramel', size: 'medium' },
+    { src: '/bar.webp', alt: 'Notre bar', size: 'medium' },
+    { src: '/galette.webp', alt: 'Galette au sarrasin', size: 'medium' },
+    { src: '/enseigne-neon.webp', alt: 'Enseigne La P\'tite Crêpe Rit', size: 'large' },
+    { src: '/salle-complete.webp', alt: 'Vue d\'ensemble du restaurant', size: 'medium' },
+    { src: '/table-intime.webp', alt: 'Table intimiste', size: 'medium' },
   ];
 
   return (
@@ -53,6 +53,8 @@ const Gallery = () => {
             <div className={`${photo.size === 'large' ? 'aspect-square' : 'aspect-square'}`}>
               <img
                 src={photo.src}
+                srcSet={`${photo.src.replace('.webp', '-sm.webp')} 640w, ${photo.src} 1200w`}
+                sizes={photo.size === 'large' ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 768px) 25vw, 50vw'}
                 alt={photo.alt}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 loading="lazy"

@@ -86,9 +86,11 @@ const Navbar = () => {
               }
             `}>
               <img
-                src="/logo.png"
+                src="/logo-sm.webp"
                 alt="La P'tite Crêpe Rit - Pornic"
                 className="w-full h-full object-contain p-0.5"
+                width="64"
+                height="64"
               />
             </div>
             {!showTransparent && (
@@ -179,6 +181,8 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-expanded={isMobileMenuOpen}
             className={`
               lg:hidden p-3 rounded-full transition-all duration-300
               ${showTransparent

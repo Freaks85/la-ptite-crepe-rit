@@ -491,11 +491,14 @@ const Menu = () => {
         ref={logoRef}
         className={`text-center mb-10 relative z-10 reveal-scale ${logoVisible ? 'revealed' : ''}`}
       >
+        <h1 className="sr-only">La carte de La P'tite Crêpe Rit, crêperie à Pornic</h1>
         <div className="w-32 h-32 mx-auto mb-6">
           <img
-            src="/logo.png"
+            src="/logo-sm.webp"
             alt="La P'tite Crêpe Rit"
             className="w-full h-full object-contain"
+            width="128"
+            height="128"
           />
         </div>
       </div>
@@ -512,7 +515,7 @@ const Menu = () => {
             className={`
               px-6 py-3 rounded-full font-medium transition-all duration-300
               ${activeCategory === cat.id
-                ? 'bg-sage text-white shadow-lg scale-105'
+                ? 'bg-sage-dark text-white shadow-lg scale-105'
                 : 'bg-white/80 text-wood-dark hover:bg-white hover:shadow-md border border-sage/20 hover:scale-105'
               }
             `}
@@ -531,12 +534,12 @@ const Menu = () => {
         <div className="text-center mb-12">
           <div className="flex items-center justify-center gap-4 mb-2">
             <div className="flex-1 h-px bg-wood/30 max-w-[100px]" />
-            <h3 className="font-display text-3xl md:text-4xl text-wood-dark tracking-wide uppercase">
+            <h2 className="font-display text-3xl md:text-4xl text-wood-dark tracking-wide uppercase">
               {currentMenu.title}
-            </h3>
+            </h2>
             <div className="flex-1 h-px bg-wood/30 max-w-[100px]" />
           </div>
-          <p className="text-wood/60 italic text-sm mt-2">{currentMenu.subtitle}</p>
+          <p className="text-wood-dark/80 italic text-sm mt-2">{currentMenu.subtitle}</p>
         </div>
 
         {/* Menu Sections */}
@@ -546,14 +549,14 @@ const Menu = () => {
               {/* Section Header avec lignes style PDF */}
               <div className="flex items-center gap-4 mb-6">
                 <div className="flex-1 h-px bg-sage/40" />
-                <h4 className="font-display text-lg md:text-2xl text-wood-dark text-center px-2 md:px-4 tracking-wide uppercase">
+                <h3 className="font-display text-lg md:text-2xl text-wood-dark text-center px-2 md:px-4 tracking-wide uppercase">
                   {section.name}
-                </h4>
+                </h3>
                 <div className="flex-1 h-px bg-sage/40" />
               </div>
 
               {section.description && (
-                <p className="text-sm text-wood/60 text-center mb-6 italic max-w-xl mx-auto">
+                <p className="text-sm text-wood-dark/80 text-center mb-6 italic max-w-xl mx-auto">
                   {section.description}
                 </p>
               )}
@@ -569,7 +572,7 @@ const Menu = () => {
                     <div className="flex items-baseline gap-2">
                       <span className="font-medium text-wood-dark">
                         {item.name}
-                        {item.unit && <span className="text-sm text-wood/50 ml-1">{item.unit}</span>}
+                        {item.unit && <span className="text-sm text-wood-dark/75 ml-1">{item.unit}</span>}
                       </span>
                       {/* Pointillés */}
                       <span className="flex-1 border-b border-dotted border-wood/30 mx-1 mb-1" />
@@ -580,7 +583,7 @@ const Menu = () => {
                     </div>
                     {/* Description en italique */}
                     {item.desc && (
-                      <p className="text-sm text-wood/50 italic mt-0.5 ml-0">
+                      <p className="text-sm text-wood-dark/75 italic mt-0.5 ml-0">
                         {item.desc}
                       </p>
                     )}
@@ -593,16 +596,16 @@ const Menu = () => {
 
         {/* Footer Note style PDF */}
         <div className="mt-16 text-center space-y-4">
-          <p className="font-handwritten text-2xl text-wood/70">
+          <p className="font-handwritten text-2xl text-wood-dark/80">
             Toutes les galettes peuvent être personnalisées selon vos préférences
           </p>
-          <p className="font-handwritten text-2xl text-wood/70">
+          <p className="font-handwritten text-2xl text-wood-dark/80">
             Toutes nos préparations sont faites maison
           </p>
-          <p className="text-sm text-wood/50 italic mt-4">
+          <p className="text-sm text-wood-dark/75 italic mt-4">
             Farine issue de l'agriculture biologique & œuf bio de plein air.
           </p>
-          <p className="text-sm text-wood/50 italic">
+          <p className="text-sm text-wood-dark/75 italic">
             Prix net service compris.
           </p>
         </div>
@@ -615,7 +618,7 @@ const Menu = () => {
       >
         <div className="relative">
           <img
-            src="/crepe-sucree.jpg"
+            src="/crepe-sucree-sm.webp"
             alt="Crêpe gourmande de La P'tite Crêpe Rit"
             className="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full shadow-2xl"
             loading="lazy"
